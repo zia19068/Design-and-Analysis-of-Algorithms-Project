@@ -1,0 +1,25 @@
+CLOSEST PAIR OF POINTS
+File                 n     Min dist   D&C (ms)  Brute(ms)  Correct
+points_1.txt       110      49.6588      0.242      0.951     True
+points_2.txt       150      59.2368      0.281      1.642     True
+points_3.txt       200      24.1868      0.402      2.747     True
+points_4.txt       250      23.0217      0.441      4.419     True
+points_5.txt       300      17.8045      0.551      6.377     True
+points_6.txt       350      12.6491      0.653      9.072     True
+points_7.txt       400      14.1421      0.647     11.874     True
+points_8.txt       450       6.0000      0.758     14.856     True
+points_9.txt       500       8.5440      1.026     26.219     True
+points_10.txt      600       6.4031      1.600     40.941     True
+
+INTEGER MULTIPLICATION (Karatsuba)
+File             Digits Karatsuba(ms) Built-in(ms)  Correct
+numbers_1.txt       110        3.371       0.0011     True
+numbers_2.txt       150        2.596       0.0008     True
+numbers_3.txt       200        3.155       0.0011     True
+numbers_4.txt       300        6.605       0.0016     True
+numbers_5.txt       400        9.917       0.0026     True
+numbers_6.txt       500       13.728       0.0038     True
+numbers_7.txt       600       20.305       0.0048     True
+numbers_8.txt       700       23.874       0.0070     True
+numbers_9.txt       850       32.447       0.0098     True
+numbers_10.txt     1000       43.675       0.0113     True
